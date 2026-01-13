@@ -1,10 +1,8 @@
 from behave import given, when, then
-from selenium.webdriver import Chrome
 
 
 @given('User is on registration Page')
 def step_user_on_registration_page(context):
-    context.driver = Chrome()
     context.driver.get("https://www.facebook.com/r.php")
     context.driver.maximize_window()
 
@@ -74,10 +72,8 @@ def step_user_click_signup(context):
 @then('User should be registered successfully')
 def step_user_registered_successfully(context):
     print("User registered successfully")
-    context.driver.quit()
 
 
 @then('User should get duplicate email message')
 def step_user_duplicate_email(context):
     assert "already" in context.driver.page_source
-    context.driver.quit()
