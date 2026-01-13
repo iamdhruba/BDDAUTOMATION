@@ -54,7 +54,7 @@ def step_user_click_gender(context):
 @when('User enters email')
 def step_user_enters_email(context):
     context.driver.find_element(
-        "xpath", "(//input[@type='text']").send_keys("rammagar@gmail.com")
+        "xpath", "//input[@aria-label='Mobile number or email']").send_keys("rammagar@gmail.com")
 
 
 @when('User enters password')

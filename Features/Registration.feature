@@ -1,6 +1,6 @@
 Feature: Verifying registration functionality 
 
-
+    @sanity
     Scenario:  registration with valid data 
     Given User is on registration Page 
     when User enters firstname
@@ -14,7 +14,7 @@ Feature: Verifying registration functionality
     And User click on Signup button
     Then User should be registered successfully
 
-
+    @smoke
     Scenario:   registration with duplicate email data
     Given User is on registration Page 
     When User enters firstname
